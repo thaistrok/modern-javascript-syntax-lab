@@ -12,7 +12,10 @@
 const nums = [13, 87, 2, 89, 12, 4, 90, 63];
 
 // Your code here:
-const numsTimesTwo = nums.map(num => num * 2);
+const numsTimesTwo = nums.map(function(num) {
+  return num * 2;
+});
+
 
 console.log(numsTimesTwo);
 
@@ -50,8 +53,6 @@ const car = {
 // Your code here:
 const { make, model } = car;
 
-console.log(make);
-console.log(model);
 
 // ! Exercise 4: 
 // a. Duplicate the provided `morePizzaToppings` array using the spread 
@@ -66,7 +67,6 @@ const morePizzaToppings = ['Cheese', 'Sauce'];
 // Your code here:
 const uncontroversialPizzaToppings = [...morePizzaToppings];
 
-console.log(uncontroversialPizzaToppings);
 
 // ! Exercise 5:
 // a. Duplicate the provided `anotherCar` object and spread its values into a 
@@ -90,8 +90,8 @@ const myCar = { ...anotherCar };
 myCar.make = 'Honda';
 myCar.model = 'Civic';
 
-console.log(anotherCar);
-console.log(myCar);
+console.log('anotherCar:', anotherCar); 
+console.log('myCar:', myCar); 
 
 // ! Exercise 6:
 // a. Define a variable named `propertyName` and assign a string (like 
@@ -105,9 +105,9 @@ console.log(myCar);
 // d. Console log the `userProfile` object to see the result.
 //
 // Your code here:
-const propertyName = 'username';
+const propertyName = 'email';
 const userProfile = {
-  [propertyName]: 'johndoe',
+  [propertyName]: 'yusuf.dev@GA.com',
 };
 
 console.log(userProfile);
@@ -128,7 +128,6 @@ function describeAnimal(noun = 'cat', adjective = 'orange') {
 }
 
 describeAnimal();
-describeAnimal('dog', 'blue');
 
 // ! Exercise 9:
 // a. Convert the following `if...else` statement into a ternary:
@@ -144,7 +143,8 @@ describeAnimal('dog', 'blue');
 const pizza = 'tasty';
 
 // Your code here:
-pizza === 'tasty' ? console.log('yum') : console.log('yuck');
+console.log(pizza === 'tasty' ? 'yum' : 'yuck');
+
 
 // ! Exercise 10:
 // ! 10.1: Set language
@@ -164,7 +164,7 @@ pizza === 'tasty' ? console.log('yum') : console.log('yuck');
 // Your code here (localLangConfig is provided to get you started):
 
 // Simulated language configuration (change this variable to test)
-const localLangConfig = null; // Change to 'es', 'fr', etc., or leave it `null`.
+const localLangConfig = null; 
 
 const lang = localLangConfig || 'en';
 console.log(lang);
@@ -185,7 +185,7 @@ console.log(lang);
 // Your code here (`savedUserTheme` is provided to get you started):
 
 // Simulated user theme preference (change this variable to test)
-const savedUserTheme = null; // Change to 'dark', etc., or leave it `null`.
+const savedUserTheme = null; 
 
 const theme = savedUserTheme || 'light';
 console.log(theme);
